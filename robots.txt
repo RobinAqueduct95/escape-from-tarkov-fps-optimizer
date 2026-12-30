@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://robinaqueduct95.github.io/escape-from-tarkov-fps-optimizer/sitemap.xml

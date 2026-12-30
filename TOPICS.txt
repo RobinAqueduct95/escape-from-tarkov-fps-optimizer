@@ -1,0 +1,17 @@
+escape-from-tarkov-fps-optimizer
+tarkov-fps-optimizer
+tarkov-fps
+fps-optimizer
+test-run
+run-log
+preset-library
+side-compare
+side-by-side
+result-history
+config-export
+search-filter
+escape-from-tarkov
+escape-from-tarkov-windows
+escape-from-tarkov-tool
+escape-from-tarkov-graphics-settings
+escape-from-tarkov-performance-presets
